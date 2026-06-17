@@ -116,7 +116,10 @@ export function criarSalas() {
         "5": async () => {
           if (!estado.alarmeTocado) {
             estado.rotaAlternativa = true;
-            console.log("No quadro, voce nota a previsao de mar ruim perto da baia norte.");
+            console.log("No quadro, voce nota a previsao de mar ruim perto da baia norte.")
+            console.log("Ordem correta da vestimenta equipamentos  2, 5, 6, 7, 4, 1, 3 ")
+           
+            console.log(".");
           } else {
             console.log("O quadro de ocorrencias ja nao importa.");
           }
